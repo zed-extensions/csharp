@@ -1,7 +1,7 @@
 id = "csharp"
 name = "C#"
 description = "C# support."
-version = "1.2.2"
+version = "1.3.0"
 schema_version = 1
 authors = [
     "fminkowski <fminkowski@gmail.com>",
@@ -20,6 +20,31 @@ language = "CSharp"
 [language_servers.csharp-ls]
 name = "csharp-ls"
 language = "CSharp"
+
+[debug_adapters.netcoredbg]
+schema_path = "debug_adapter_schemas/netcoredbg.json"
+
+# Turns a `dotnet run` task into a build-then-debug scenario.
+[debug_locators.dotnet]
+
+# netcoredbg release archives; GitHub asset downloads redirect to
+# release-assets.githubusercontent.com.
+[[capabilities]]
+kind = "download_file"
+host = "github.com"
+path = ["Samsung", "netcoredbg", "releases", "**"]
+
+[[capabilities]]
+kind = "download_file"
+host = "release-assets.githubusercontent.com"
+path = ["**"]
+
+# Used by the `dotnet` debug locator to ask MSBuild where the build output
+# landed (`dotnet build -getProperty:TargetPath`).
+[[capabilities]]
+kind = "process:exec"
+command = "dotnet"
+args = ["**"]
 
 [grammars.c_sharp]
 repository = "https://github.com/tree-sitter/tree-sitter-c-sharp"
