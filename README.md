@@ -2,6 +2,15 @@
 
 A [C#](https://learn.microsoft.com/en-us/dotnet/csharp/) extension for [Zed](https://zed.dev).
 
+## Razor
+
+`.razor` and `.cshtml` files are highlighted as Razor: directives, embedded
+C#, markup, and the CSS/JavaScript inside `<style>` and `<script>` elements.
+Markup highlighting uses Zed's HTML extension, which ships with Zed.
+
+This is syntax highlighting only. The C# language servers are registered for
+`.cs` files and are not attached to Razor documents.
+
 ## Debugging
 
 The extension provides the [netcoredbg](https://github.com/Samsung/netcoredbg)
