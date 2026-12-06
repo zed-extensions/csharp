@@ -54,3 +54,7 @@ commit = "485f0bae0274ac9114797fc10db6f7034e4086e3"
 repository = "https://github.com/tree-sitter-grammars/tree-sitter-xml"
 commit = "863dbc381f44f6c136a399e684383b977bb2beaa"
 path = "xml"
+
+[grammars.razor]
+repository = "https://github.com/alfpricot/tree-sitter-razor-modern"
+commit = "fa9264bcc1af01c260a28749f180ac5577a40fea"
